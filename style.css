@@ -1,0 +1,110 @@
+body.aesthetic {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  font-family: 'Segoe UI', sans-serif;
+  transition: background 0.5s ease;
+}
+
+body.dark {
+  background: #121212;
+  color: #f1f1f1;
+  transition: background 0.5s ease;
+}
+
+body.light {
+  background: #f1f1f1;
+  color: #000;
+  transition: background 0.5s ease;
+}
+
+.calculator {
+  width: 350px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  padding: 20px;
+  transition: box-shadow 0.3s ease;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 10px;
+}
+
+button {
+  border: none;
+  background: linear-gradient(145deg, #ffffff, #e6e6e6);
+  border-radius: 15px;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+button:hover {
+  background: #dce5f2;
+  color: #000;
+  transform: scale(1.03);
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: inset 1px 1px 4px rgba(0,0,0,0.1);
+}
+
+input#displayExpression {
+  font-size: 24px;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.08);
+  border: 1px solid #ccc;
+  transition: box-shadow 0.3s;
+}
+
+input#displayExpression:focus {
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
+  outline: none;
+}
+
+#toggleScientificBtn.active,
+#toggleAngleBtn.active {
+  background-color: #cce5ff !important;
+  color: #004085 !important;
+  border-color: #b8daff !important;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+}
+
+.btn-scientific {
+  border: 1px solid #007bff;
+  color: #007bff;
+  background-color: transparent;
+  font-weight: 500;
+}
+
+.btn-scientific.active {
+  background-color: #cce5ff;
+  color: #004085;
+  border-color: #b8daff;
+}
+
+#toggleAngleBtn.active {
+  background-color: #d1f7d6 !important;
+  color: #056608 !important;
+  border-color: #a3e5ae !important;
+  box-shadow: 0 0 8px rgba(40, 167, 69, 0.4);
+}
+
+.btn-angle {
+  border: 1px solid #28a745;
+  color: #28a745;
+  background-color: transparent;
+  font-weight: 500;
+}
+
+.btn-angle.active {
+  background-color: #d1f7d6;
+  color: #056608;
+  border-color: #a3e5ae;
+}
